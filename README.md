@@ -14,11 +14,14 @@ Freestyle BMX.
 
 - **With RecompLauncher:** add Dave Mirra Freestyle BMX: Maximum Remix, pick your disc image (the `.cue` with its `.bin`
   tracks, or a `.chd`), and let its setup step download the build tools and build the game.
-- **By hand on Windows:** download `DaveMirraMaximumRemix-<version>-Windows-x64.zip` from [Releases](../../releases),
-  unpack it into a folder of its own and run `Dave Mirra Maximum Remix.exe`. Keep the exe and its `_internal` folder
-  together.
+- **By hand on Windows:** download `DaveMirraMaximumRemix-<version>-Windows-x64.zip` from [Releases](../../releases)
+  and unpack it: it holds one folder, `Dave Mirra Maximum Remix`. Run `Dave Mirra Maximum Remix.exe` in it, and keep
+  the exe and its `_internal` folder together. (Up to v1.2.9 the zip had no folder of its own. Updating such an
+  install by hand: delete the old `_internal` folder and the old launcher program, then move the new folder's
+  contents into your old folder. It keeps your `tools`, `project`, `work`, `game` (your saves and settings),
+  `launcher.json` and `Dave Mirra BMX` folder.)
 - **By hand on Linux:** put the `.AppImage` in a folder of its own and run it (it keeps its files next to itself), or
-  unpack the `.tar.xz` into a folder of its own and run `Dave Mirra Maximum Remix` there.
+  unpack the `.tar.xz` (it holds the folder `Dave Mirra Maximum Remix`) and run `Dave Mirra Maximum Remix` there.
 
 The launcher downloads the build tools and the project's source into its own folder, builds the game from your disc
 and starts it.
